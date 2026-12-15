@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ostapenko.studio/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ostapenko.studio/uv-index/</loc>
@@ -46,11 +46,11 @@
   </url>
   <url>
     <loc>https://ostapenko.studio/moon-tonight/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ostapenko.studio/fifteenly/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ostapenko.studio/raillogic/</loc>
@@ -546,7 +546,7 @@
   </url>
   <url>
     <loc>https://ostapenko.studio/pairbound/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ostapenko.studio/dryingday/privacy.html</loc>
@@ -2410,10 +2410,14 @@
   </url>
   <url>
     <loc>https://ostapenko.studio/eclipath/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ostapenko.studio/eclipath/privacy.html</loc>
     <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://ostapenko.studio/liftandballast/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
 </urlset>
