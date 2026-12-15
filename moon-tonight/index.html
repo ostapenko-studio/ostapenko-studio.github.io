@@ -74,16 +74,13 @@
     }
     .store-links {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
-      gap: 0.75rem;
-      margin-top: 0.75rem;
+      gap: 0.625rem;
+      margin-top: 0.875rem;
     }
-    /* The official badge artwork carries its own padding; the negative
-       margin trims it so the badge aligns optically with the text column. */
-    .store-links img { display: block; height: 52px; width: auto; margin-left: -8px; }
-    /* Apple's badge artwork is trimmed tight, so no compensating margin;
-       40px matches the visible height of the padded Play badge. */
-    .store-links img.appstore { height: 40px; margin-left: 0; }
+    /* Both badges are trimmed to their visible edge, so one height lines them up. */
+    .hero .store-links img { display: block; height: 40px; width: auto; border-radius: 0; box-shadow: none; }
     .store-links .status { margin-top: 0; }
     section { margin-top: 3.5rem; border-top: 1px solid var(--line); padding-top: 2.5rem; }
     section h2 {
@@ -158,8 +155,8 @@
         <h1>Moon Tonight</h1>
         <p class="tagline">Tonight’s Moon, at a glance.</p>
         <div class="store-links">
-          <a href="https://play.google.com/store/apps/details?id=studio.ostapenko.moontonight"><img src="/badges/google-play-badge.png" alt="Get it on Google Play" width="646" height="250"></a>
-          <a href="https://apps.apple.com/app/moon-tonight/id6818172341"><img class="appstore" src="/badges/app-store-badge.svg" alt="Download on the App Store" width="120" height="40"></a>
+          <a href="https://play.google.com/store/apps/details?id=studio.ostapenko.moontonight"><img src="/badges/google-play-badge-trim.png" alt="Get it on Google Play" width="564" height="168"></a>
+          <a href="https://apps.apple.com/app/moon-tonight/id6818172341"><img src="/badges/app-store-badge.svg" alt="Download on the App Store" width="120" height="40"></a>
         </div>
       </div>
     </header>

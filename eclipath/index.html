@@ -72,6 +72,16 @@
       color: var(--accent);
       font-weight: 500;
     }
+    .store-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.625rem;
+      margin-top: 0.875rem;
+    }
+    /* Both badges are trimmed to their visible edge, so one height lines them up. */
+    .hero .store-links img { display: block; height: 40px; width: auto; border-radius: 0; box-shadow: none; }
+    .store-links .status { margin-top: 0; }
     section { margin-top: 3.5rem; border-top: 1px solid var(--line); padding-top: 2.5rem; }
     section h2 {
       font-size: 0.8125rem;
@@ -112,7 +122,10 @@
       <div>
         <h1>Eclipath</h1>
         <p class="tagline">Trace one loop through sun and moon rooms. Every puzzle has exactly one solution.</p>
-        <span class="status"><a href="https://play.google.com/store/apps/details?id=studio.ostapenko.eclipath">Get it on Google&nbsp;Play</a> · Coming soon to the App&nbsp;Store</span>
+        <div class="store-links">
+          <a href="https://play.google.com/store/apps/details?id=studio.ostapenko.eclipath"><img src="/badges/google-play-badge-trim.png" alt="Get it on Google Play" width="564" height="168"></a>
+          <span class="status">Coming soon to the App&nbsp;Store</span>
+        </div>
       </div>
     </header>
 
