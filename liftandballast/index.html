@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lift &amp; Ballast — Dosun-Fuwari Puzzle | Ostapenko Studio</title>
-  <meta name="description" content="A calm gravity logic puzzle. Balloons rise, weights fall: place one of each in every room. Every puzzle has exactly one solution, reachable by logic alone. Coming soon to Google Play and the App Store.">
+  <meta name="description" content="A calm gravity logic puzzle. Balloons rise, weights fall: place one of each in every room. Every puzzle has exactly one solution, reachable by logic alone. On Google Play; coming soon to the App Store.">
   <link rel="canonical" href="https://ostapenko.studio/liftandballast/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ostapenko.studio/liftandballast/">
@@ -72,6 +72,16 @@
       color: var(--accent);
       font-weight: 500;
     }
+    .store-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.625rem;
+      margin-top: 0.875rem;
+    }
+    /* Both badges are trimmed to their visible edge, so one height lines them up. */
+    .hero .store-links img { display: block; height: 40px; width: auto; border-radius: 0; box-shadow: none; }
+    .store-links .status { margin-top: 0; }
     section { margin-top: 3.5rem; border-top: 1px solid var(--line); padding-top: 2.5rem; }
     section h2 {
       font-size: 0.8125rem;
@@ -112,7 +122,10 @@
       <div>
         <h1>Lift &amp; Ballast</h1>
         <p class="tagline">Balloons rise. Weights fall. Place one of each in every room.</p>
-        <span class="status">Coming soon to Google&nbsp;Play and the App&nbsp;Store</span>
+        <div class="store-links">
+          <a href="https://play.google.com/store/apps/details?id=studio.ostapenko.liftandballast"><img src="/badges/google-play-badge-trim.png" alt="Get it on Google Play" width="564" height="168"></a>
+          <span class="status">Coming soon to the App&nbsp;Store</span>
+        </div>
       </div>
     </header>
 
